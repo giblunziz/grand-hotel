@@ -1,0 +1,11 @@
+{
+  "promptDelete": false,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "90_Inbox",
+  "attachmentFolderPath": "98_attachments",
+  "alwaysUpdateLinks": true,
+  "readableLineLength": false,
+  "trashOption": "local",
+  "focusNewTab": false,
+  "showLineNumber": false
+}

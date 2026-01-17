@@ -1,0 +1,237 @@
+{
+  "main": {
+    "id": "3d7d01da698affcf",
+    "type": "split",
+    "children": [
+      {
+        "id": "e47da1dd9a872b41",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "59a1d2062944d92e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01_Bible/Personnages/Personnage - Concurrente.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Personnage - Concurrente"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9db2eff19ec6e163",
+    "type": "split",
+    "children": [
+      {
+        "id": "808e6242673d56e5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b122854d6c009b43",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "1d21b884624192e8",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "inauguration",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "byModifiedTime"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "424c35c1c0385080",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 454.5
+  },
+  "right": {
+    "id": "071d15f84dc255c9",
+    "type": "split",
+    "children": [
+      {
+        "id": "1faf9166abf49ac1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6454e1658ef73e91",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "02_Récit/Dialogues/CH01 - Le Retour.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for CH01 - Le Retour"
+            }
+          },
+          {
+            "id": "f980c0419669c8a9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "02_Récit/Dialogues/CH01 - Le Retour.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from CH01 - Le Retour"
+            }
+          },
+          {
+            "id": "8beaf312b16e80d8",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "aadd871bff5c6298",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "bb79392daa8a5560",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "02_Récit/Dialogues/CH01 - Le Retour.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of CH01 - Le Retour"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "b122854d6c009b43",
+  "lastOpenFiles": [
+    "03_Assets/Personnages/Concurrente/pr_concurrente_fusain.png",
+    "01_Bible/Personnages/Personnage - Concurrente.md",
+    "01_Bible/Personnages/Personnage - Victoire Darmancier.md",
+    "01_Bible/Personnages/Personnage - Irène.md",
+    "03_Assets/Personnages/Concurrente/pr_concurrente_portrait.png",
+    "02_Récit/Notes/Note_-_Preuves_et_documents_Sonia.md",
+    "03_Assets/Personnages/Concurrente/desktop.ini",
+    "03_Assets/Personnages/Concurrente",
+    "02_Récit/Notes/desktop.ini",
+    "02_Récit/Rédaction/Le Mausolée.md",
+    "02_Récit/Notes",
+    "02_Récit/Dialogues/CH08 - Retrouvailles.md",
+    "03_Assets/Personnages/Comtesse de Lautrec/pr_comtesse_lora_port_de_tete.png",
+    "03_Assets/Personnages/Comtesse de Lautrec/pr_comtesse_lora_regards.png",
+    "03_Assets/Personnages/Comtesse de Lautrec/pr_comtesse_portrait_02.png",
+    "03_Assets/Personnages/Comtesse de Lautrec/pr_comtesse_lora_micro_expressions.png",
+    "03_Assets/Personnages/Comtesse de Lautrec/pr_comtesse_granf_hotel_escaler.png",
+    "03_Assets/Personnages/Comtesse de Lautrec/pr_comtesse_garden_party-01.png",
+    "03_Assets/Personnages/Comtesse de Lautrec/pr_comtesse_lora_expression_01.png",
+    "03_Assets/Personnages/Comtesse de Lautrec/pr_comtesse_portrait_photo.png",
+    "01_Bible/Personnages/Personnage___Comtesse_de_Lautrec.md",
+    "02_Récit/Dialogues/CH10 - Le Mausolee notes brutes 20260116.md",
+    "02_Récit/Dialogues/CH11 - Notes_session_VIKTORE_20260117_matin.md",
+    "02_Récit/Dialogues/Ch04 - Le Déclic.md",
+    "02_Récit/Dialogues/CH03 - L'Arrivée.md",
+    "01_Bible/Objets/Objet - Charte des Fondateurs.md",
+    "02_Récit/Dialogues/CH01 - Le Retour.md",
+    "02_Récit/Dialogues/CH06 - Le Grand Chêne.md",
+    "02_Récit/Scènes/CH07/SC07-06 — Sortie — Contournement.md",
+    "02_Récit/Scènes/CH07/SC07-05 — Escalier — Inversion.md",
+    "02_Récit/Scènes/CH07/SC07-04 — Demi-palier — Présentation.md",
+    "02_Récit/Scènes/CH07/SC07-03 — Hall — Norbert.md",
+    "02_Récit/Scènes/CH07/SC07-02 — Salons — Traversée.md",
+    "02_Récit/Scènes/CH07/SC07-01 — Lingerie — Observation.md",
+    "02_Récit/Scènes/CH10/SC10-03 — Palier — Seuil.md",
+    "02_Récit/Chapitres/CH10 — Révélation (2).md",
+    "02_Récit/Chapitres/CH10 — Révélation (1).md",
+    "02_Récit/Dialogues/CH09 - Revelation.md",
+    "01_Bible/Objets/Objet — Symboles du Cercle — Compilé.md",
+    "pr_norbert.zip",
+    "02_Récit/Rédaction/desktop.ini",
+    "02_Récit/Rédaction",
+    "03_Assets/Personnages/Sophy",
+    "01_Bible/Sessions",
+    "01_Bible/Nouveau dossier",
+    "Untitled.canvas"
+  ]
+}

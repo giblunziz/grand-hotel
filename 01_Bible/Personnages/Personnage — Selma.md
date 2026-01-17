@@ -1,0 +1,82 @@
+---
+type: personnage
+id: PERS-SELMA
+nom: "Selma"
+role: "Intermédiaire / source d’informations pour Varenne (spin doctor canon global)"
+statut: canon
+premiere_apparition: "Mention CH07"
+poitrine: 85C
+taille: 1.66m
+mensurations: [88,64,90]
+liens:
+  - "[[01_Bible/Personnages/Personnage — Varenne|Varenne]]"
+  - "[[01_Bible/Personnages/Personnage — Sonia|Sonia]]"
+---
+
+# Personnage — Selma
+
+## Rôle dans CH06–CH07
+- N’apparaît pas physiquement dans ces chapitres, mais structure l’action de Varenne :
+  - Varenne profite d’une opportunité pour tester ce que **Selma lui a rapporté** le matin même.
+
+## Informations disponibles
+- Selma est citée comme une personne qui comprend rapidement les rapports de force :
+  - “Sonia ne laisse personne diriger la danse, sauf si elle le décide.”
+- Elle sert de relais entre l’intuition de Varenne et la réalité de Sonia.
+
+## Notes
+- Les détails complets de Selma existent ailleurs dans le canon global ; ici, elle est **fonctionnelle** (motivation de scène).
+
+
+## Ajouts — Canon global (à intégrer sans réécriture des sections existantes)
+
+### Positionnement général
+- **Fonction** : Selma est la **spin doctor** de Varenne (conseil, lecture des rapports de force, cadrage narratif, gestion de crise).
+- **Statut** : Selma **ne fait pas partie du Cercle**. Elle gravite autour de ses détenteurs de pouvoir sans en être membre.
+- **Utilité pour Varenne** : interface “propre” entre ses inquiétudes et la réalité terrain (enquête, interprétation, hypothèses, recommandations).
+
+### Psychologie et style d’action
+- **Intelligence sociale** : comprend vite les dynamiques d’ascendant et de contrôle. Formule canon : « Sonia ne laisse personne diriger la danse, sauf si elle le décide. »
+- **Éthique de travail** : froideur fonctionnelle et efficacité. Elle privilégie le diagnostic et la stratégie à l’émotion… jusqu’au moment où Sonia l’atteint.
+- **Tonalité** : élégance maîtrisée, sang-froid, capacité à soutenir une contradiction sans perdre la face.
+
+### Relation à Varenne (canon)
+- **Rapport hiérarchique** : travaille pour Varenne (missionnée), mais conserve une marge de manœuvre et une franchise contrôlée.
+- **Interaction canon observée** :
+  - Varenne la fait entrer dans son bureau.
+  - Il lui demande des nouvelles concernant « son enregistrement » (trace/réservation/système interne).
+  - Selma répond : « Non, toujours rien, c’est à n’y rien comprendre… »
+- **Fonction dramatique** : elle est le miroir rationnel des inquiétudes de Varenne — et un futur angle mort, car elle changera d’allégeance.
+
+### Relation à Sonia (canon — trajectoire)
+- **Futur lien** : Selma deviendra la **compagne** de Sonia et lui sera **dévouée**.
+- **Allégeance** : elle choisira Sonia à la fois par **raison** (héritière, légitimité) et par **cœur** (attirance, admiration, apaisement).
+- **Dynamique** : relation asymétrique dans la forme (dévouement / soumission), mais profondément choisie et assumée par Selma.
+  - Note de mise en scène : cette dimension intime doit rester dans le registre **sensuel suggéré** (non explicite) conformément au ton global.
+
+## Ajouts — Apparence (codes visuels canoniques)
+- **Cheveux** : blonde (longs dans plusieurs scènes/variantes), souvent travaillés (élégance “lounge chic”).
+- **Référence visage validée** : traits fins, maquillage soigné, regard clair, tenue de posture aristocratique.
+- **Silhouette / présence** : démarche assurée, calme ; elle “entre” dans une pièce comme si elle y avait déjà sa place.
+- **Garde-robe** : noir cocktail et tenues de journée très élégantes (cohérence palace), avec une sobriété d’influence.
+
+## Ajouts — Chronologie (mise en cohérence CH01–CH04 et canon étendu)
+
+### Avant / hors-champ
+- Selma existe déjà comme ressource stratégique de Varenne (spin doctor), active même lorsqu’elle n’est pas montrée.
+
+### CH04 — Le Déclic (présence en coulisses)
+- Selma apparaît au bureau de Varenne après l’arrivée de Sonia :
+  - entrée discrète,
+  - échange bref,
+  - constat d’incohérence sur “l’enregistrement”.
+- Cette scène installe Selma comme **levier d’enquête** et comme **fil narratif** vers des révélations ultérieures.
+
+### Canon étendu (chapitres ultérieurs, déjà actés)
+- Selma est amenée à enquêter sur Sonia, à la comprendre, puis à basculer vers elle.
+- Elle sera travaillée par un dilemme : loyauté envers Varenne, fascination/attirance envers Sonia, et intérêt propre (cœur + raison).
+
+## Ajouts — Points d’ombre à verrouiller plus tard
+- **Nature exacte de “l’enregistrement”** : administratif (réservation), système interne (accès), ou dispositif lié au Cercle.
+- **Modalité de la mission** : ce que Varenne demande explicitement à Selma (enquête, surveillance, construction d’un récit public).
+- **Déclencheur du basculement** : moment précis où Selma cesse d’être “outil de Varenne” pour devenir “alliée de Sonia”.
